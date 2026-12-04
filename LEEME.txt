@@ -1,0 +1,16 @@
+Portfolio — Rocío Consuegra
+===========================
+
+Contenido
+- index.html : toda la web (HTML, CSS y JavaScript en un solo archivo)
+- img/       : imágenes de los proyectos, fotos y pegatinas
+
+Cómo verla
+- Abre index.html en el navegador (con internet, para que carguen las tipografías de Google Fonts).
+
+Cómo publicarla
+- Sube la carpeta completa (index.html + img/) a cualquier hosting estático:
+  Netlify (arrastrar la carpeta en app.netlify.com/drop), GitHub Pages, Vercel, etc.
+
+Colores: #fffafc · #f8cadb · #ff4fa0 · #0c0b0c
+Tipografías: Bricolage Grotesque, Instrument Serif, Inter (Google Fonts)
